@@ -51,7 +51,7 @@ print(cfa)
 print(coding_stuff.index("C"))
 print(coding_stuff.index("F"))
 
-more_codingstuff = "Coding For All People"
+more_codingstuff = "Coding For All People" # Use rfind to determine the position of the last occurrence of l in Coding For All People.
 print(more_codingstuff.rfind("l"))
 
 sentence = 'You cannot end a sentence with because because because is a conjunction'
