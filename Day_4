@@ -45,9 +45,11 @@ python_stuff = 'Python for everyone'
 pfe = python_stuff[0] + python_stuff[7] + python_stuff[11]
 print(pfe)
 
+# Create an acronym or an abbreviation for the name 'Coding For All'.
 coding_stuff = "Coding For All"
 cfa = coding_stuff[0] + coding_stuff[7] + coding_stuff[11]
 print(cfa)
+
 print(coding_stuff.index("C")) # Use index to determine the position of the first occurrence of C in Coding For All.
 print(coding_stuff.index("F")) # Use index to determine the position of the first occurrence of F in Coding For All.
 
