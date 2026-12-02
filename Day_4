@@ -41,7 +41,7 @@ print(coding_stuff[13]) #Index
 coding_stuff = "Coding For All"
 print(coding_stuff[10])
 
-python_stuff = 'Python for everyone'
+python_stuff = 'Python for everyone' # Create an acronym or an abbreviation for the name 'Python For Everyone'.
 pfe = python_stuff[0] + python_stuff[7] + python_stuff[11]
 print(pfe)
 
