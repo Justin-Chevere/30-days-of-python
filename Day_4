@@ -29,7 +29,7 @@ python_stuff = "Python For Everyone"
 print(python_stuff.replace('For Everyone','For All'))
 print(company.split())
 companies = "Amazon, Google, Microsoft, Apple, IBM, Oracle, Amazon"
-print(companies.split(","))
+print(companies.split(",")) # "Facebook, Google, Microsoft, Apple, IBM, Oracle, Amazon" split the string at the comma.
 
 # What is the character at index 0 in the string Coding For All. the answer is C
 coding_stuff = "Coding For All"
