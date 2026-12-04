@@ -24,6 +24,7 @@ company = "Coding For All" # Declare a variable named company and assign it to a
 print(company) # Print the variable company using print().
 #Change all the characters to uppercase letters using upper() method
 
+# Change all the characters to lowercase letters using lower() method.
 print(company[6:])
 print(company.find('Coding'))
 print(company.replace('Coding', 'Python'))
