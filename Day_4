@@ -27,7 +27,9 @@ print(company) # Print the variable company using print().
 # Change all the characters to lowercase letters using lower() method.
 
 # Use capitalize(), title(), swapcase() methods to format the value of the string Coding For All.
-print(company[6:])
+
+# Cut(slice) out the first word of Coding For All string.
+print(company[6:]) 
 print(company.find('Coding'))
 print(company.replace('Coding', 'Python'))
 python_stuff = "Python For Everyone"
