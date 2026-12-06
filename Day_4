@@ -30,7 +30,7 @@ print(company) # Print the variable company using print().
 
 # Cut(slice) out the first word of Coding For All string.
 print(company[6:]) 
-print(company.find('Coding'))
+print(company.find('Coding')) # Check if Coding For All string contains a word Coding using the method index, find or other methods.
 print(company.replace('Coding', 'Python'))
 python_stuff = "Python For Everyone"
 print(python_stuff.replace('For Everyone','For All'))
