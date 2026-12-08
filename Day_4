@@ -12,7 +12,7 @@ space = ' '
 print(coding + space + for1 + space + all_word) # Concatenate the string 'Coding', 'For' , 'All' to a single string, 'Coding For All'
 company = "Coding For All"
 print(company)
-print(len(company))
+print(len(company)) # Print the length of the company string using len() method and print().
 print(company.upper())
 print(company.lower())
 print(company.capitalize() + space  +  company.title() + space + company.swapcase()) # Concatenated version
