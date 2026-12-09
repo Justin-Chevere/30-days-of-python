@@ -14,7 +14,7 @@ company = "Coding For All"
 print(company)
 print(len(company)) # Print the length of the company string using len() method and print().
 print(company.upper()) # Change all the characters to uppercase letters using upper() method.
-print(company.lower())
+print(company.lower()) # Change all the characters to lowercase letters using lower() method.
 print(company.capitalize() + space  +  company.title() + space + company.swapcase()) # Concatenated version
 print(company.capitalize() 
 print(company.tittle()) 
