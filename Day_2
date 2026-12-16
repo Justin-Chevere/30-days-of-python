@@ -1,5 +1,5 @@
 Exercise Level 1
-#'Day 2:30 days of programing'
+#'Day 2:30 days of programing' #  Variables, Builtin Functions
 first_name = 'Justin' # Declare a first name variable and assign a value to it
 last_name = 'Ruiz' # Declare a last name variable and assign a value to it
 full_name = 'Justin Ruiz' # Declare a full name variable and assign a value to it
